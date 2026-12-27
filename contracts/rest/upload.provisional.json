@@ -1,0 +1,11 @@
+{
+  "provenance": "provisional; fake-transport fixture",
+  "request": {
+    "method": "POST",
+    "path": "$upload",
+    "query": { "$rawPict": "true" },
+    "contentType": "multipart/form-data"
+  },
+  "response": { "url": "/rest/$upload/<id>", "id": "<id>" },
+  "note": "upload response field names need a server capture"
+}

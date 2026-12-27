@@ -1,0 +1,32 @@
+{
+  "provenance": "verified: captured from local 4D Server 21.2 bundle",
+  "capturedAt": "2026-12-27T01:29:11.816477Z",
+  "serverVersion": "4D/21.0.2",
+  "request": {
+    "method": "GET",
+    "path": "$catalog"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "__UNIQID": "75D5023218A94596A78E0BF568BDFEEE",
+      "__BASEID": "B0000000000000000000000000000001",
+      "__NAME": "FourDTestServer",
+      "properties": {
+        "supportJSONEntityKey": true
+      },
+      "dataClasses": [
+        {
+          "name": "Customer",
+          "uri": "/rest/$catalog/Customer",
+          "dataURI": "/rest/Customer"
+        },
+        {
+          "name": "Order",
+          "uri": "/rest/$catalog/Order",
+          "dataURI": "/rest/Order"
+        }
+      ]
+    }
+  }
+}

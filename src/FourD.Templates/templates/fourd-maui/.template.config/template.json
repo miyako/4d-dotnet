@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "FourD .NET SDK",
+  "classifications": ["4D", "MAUI", "Mobile"],
+  "identity": "FourD.Templates.Maui",
+  "name": "4D MAUI App",
+  "shortName": "fourd-maui",
+  "tags": { "language": "C#", "type": "project" },
+  "sourceName": "FourDApp",
+  "preferNameDirectory": true,
+  "symbols": {
+    "Framework": {
+      "type": "parameter",
+      "datatype": "choice",
+      "choices": [
+        { "choice": "net8.0", "description": ".NET 8 (recommended)" }
+      ],
+      "defaultValue": "net8.0",
+      "replaces": "NET_TFM"
+    }
+  }
+}

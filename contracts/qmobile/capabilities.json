@@ -1,0 +1,15 @@
+{
+  "provenance": "SDK capability ledger; no QMobile fixture captured",
+  "capabilities": {
+    "qmobile.auth.guest": { "status": "Unsupported", "note": "No captured authentication fixture." },
+    "qmobile.auth.email": { "status": "Unsupported", "note": "No captured authentication fixture." },
+    "qmobile.data.query": { "status": "Unsupported", "note": "Use the REST profile API." },
+    "qmobile.data.create": { "status": "Unsupported", "note": "Use the REST profile API." },
+    "qmobile.data.update": { "status": "Unsupported", "note": "Use the REST profile API." },
+    "qmobile.data.delete": { "status": "Unsupported", "note": "Use the REST profile API." },
+    "qmobile.media.download": { "status": "Unsupported", "note": "Use same-origin authenticated download." },
+    "qmobile.media.upload": { "status": "Unsupported", "note": "Use the REST upload API." },
+    "qmobile.offline.pull": { "status": "Unsupported", "note": "Offline pull contract not captured." },
+    "qmobile.offline.push": { "status": "Unsupported", "note": "Offline push contract not captured." }
+  }
+}

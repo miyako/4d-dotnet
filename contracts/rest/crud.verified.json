@@ -1,0 +1,82 @@
+{
+  "provenance": "verified: captured from local 4D Server 21.2 bundle",
+  "capturedAt": "2026-12-27T01:29:11.816477Z",
+  "serverVersion": "4D/21.0.2",
+  "create": {
+    "method": "POST",
+    "path": "Customer",
+    "body": {
+      "name": "Contract Capture",
+      "points": 1,
+      "active": true
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "__STATUS": {
+          "success": true
+        },
+        "__KEY": "19",
+        "__STAMP": 31,
+        "uri": "/rest/Customer[19]",
+        "__TIMESTAMP": "!!2026-12-27!!",
+        "ID": 19,
+        "name": "Contract Capture",
+        "points": 1,
+        "active": true,
+        "orders": {
+          "__deferred": {
+            "uri": "/rest/Customer[19]/orders?$expand=orders"
+          }
+        }
+      }
+    }
+  },
+  "update": {
+    "method": "PUT",
+    "path": "Customer(19)",
+    "body": {
+      "name": "Contract Capture Updated",
+      "points": 3,
+      "__KEY": "19",
+      "__STAMP": "31"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "__STATUS": {
+          "success": true
+        },
+        "__KEY": "19",
+        "__STAMP": 32,
+        "uri": "/rest/Customer[19]",
+        "__TIMESTAMP": "!!2026-12-27!!",
+        "ID": 19,
+        "name": "Contract Capture Updated",
+        "points": 3,
+        "active": true,
+        "orders": {
+          "__deferred": {
+            "uri": "/rest/Customer[19]/orders?$expand=orders"
+          }
+        }
+      }
+    }
+  },
+  "delete": {
+    "method": "DELETE",
+    "path": "Customer(19)",
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "__WEBFORM": {
+          "__PRIVILEGES": {
+            "stamp": 0
+          }
+        }
+      }
+    }
+  },
+  "note": "4D 21.2: PATCH at Customer(key) returns the entity unchanged. PUT without __KEY creates a new entity. PUT with __KEY and __STAMP updates it."
+}

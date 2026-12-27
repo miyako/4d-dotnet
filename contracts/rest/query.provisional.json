@@ -1,0 +1,23 @@
+{
+  "provenance": "provisional; fake-transport fixture",
+  "request": {
+    "method": "GET",
+    "path": "Customer",
+    "query": {
+      "$filter": "country = :1",
+      "$params": "[\"FR\"]",
+      "$orderby": "name",
+      "$top": "20"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "__entities": [
+        { "__KEY": "1", "__STAMP": "stamp-1", "name": "Alice" }
+      ],
+      "__COUNT": 1,
+      "__FIRST": 0
+    }
+  }
+}

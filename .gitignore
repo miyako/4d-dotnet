@@ -1,0 +1,14 @@
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+.vs/
+.DS_Store
+contracts/fixtures/*.jsonl
+samples/ConsoleSample/generated/
+
+# Local 4D test server runtime artifacts
+tests/FourDTestServer/Data/
+tests/FourDTestServer/userPreferences.*/
+tests/FourDTestServer/Project/DerivedData/

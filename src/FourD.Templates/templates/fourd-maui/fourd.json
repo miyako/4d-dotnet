@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "development": {
+      "server": "https://localhost:8443/rest/",
+      "authentication": "directory",
+      "username": "demo",
+      "passwordEnv": "FOURD_PASSWORD",
+      "allowInsecureHttp": true
+    }
+  }
+}

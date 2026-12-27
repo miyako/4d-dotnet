@@ -1,0 +1,8 @@
+{
+  "provenance": "provisional; fake-transport fixture",
+  "create": { "method": "POST", "path": "Customer", "body": { "name": "Alice" },
+    "response": { "__entity": { "__KEY": "1", "__STAMP": "stamp-1", "name": "Alice" } } },
+  "update": { "method": "PATCH", "path": "Customer(1)", "body": { "name": "Alicia" },
+    "response": { "__entity": { "__KEY": "1", "__STAMP": "stamp-2" } } },
+  "delete": { "method": "DELETE", "path": "Customer(1)" }
+}

@@ -1,0 +1,10 @@
+{
+  "provenance": "provisional; fake-transport fixture",
+  "request": {
+    "method": "POST",
+    "path": "Customer/recalculateScore",
+    "body": ["1"]
+  },
+  "response": { "__result": { "score": 42 } },
+  "note": "actual result envelope may be __result, __entity or a plain value"
+}

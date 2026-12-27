@@ -1,0 +1,6 @@
+{
+  "provenance": "provisional; entity-set support is gated behind documented paths and has no server capture",
+  "create": { "method": "POST", "path": "Customer", "body": { "filter": "country = :1", "params": ["FR"] } },
+  "response": { "__entityset": { "__uri": "/rest/$entityset/<id>", "__id": "<id>" } },
+  "note": "create/continue/release shapes require capture before being considered verified"
+}

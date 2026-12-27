@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <AssemblyName>FourD.Maui.Controls</AssemblyName>
+    <RootNamespace>FourD.Maui.Controls</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../FourD.Core/FourD.Core.csproj" />
+    <ProjectReference Include="../FourD.Maui/FourD.Maui.csproj" />
+    <ProjectReference Include="../FourD.Offline/FourD.Offline.csproj" />
+  </ItemGroup>
+</Project>

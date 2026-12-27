@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>fourd</AssemblyName>
+    <RootNamespace>FourD.CodeGen.Tool</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>fourd</ToolCommandName>
+    <PackageId>FourD.CodeGen.Tool</PackageId>
+    <Version>0.1.0-alpha</Version>
+    <Description>4D .NET SDK catalog acquisition and code generation CLI.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../FourD.Core/FourD.Core.csproj" />
+    <ProjectReference Include="../FourD.CodeGen/FourD.CodeGen.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+{
+  "provenance": "target shape from public REST documentation; not a server capture",
+  "dataClasses": [
+    {
+      "name": "Customer",
+      "attributes": [
+        { "name": "name", "type": "string", "mandatory": true },
+        { "name": "annualRevenue", "type": "real" }
+      ],
+      "relations": [
+        { "name": "orders", "relatedDataClass": "Order" }
+      ],
+      "functions": [
+        { "name": "recalculateScore" }
+      ]
+    }
+  ],
+  "functions": [
+    { "name": "refreshAnalytics" }
+  ]
+}

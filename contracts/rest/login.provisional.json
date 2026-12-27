@@ -1,0 +1,13 @@
+{
+  "provenance": "provisional; fake-transport fixture",
+  "request": {
+    "method": "POST",
+    "path": "$directory/login",
+    "headers": { "4D-USERNAME": "<user>", "4D-PASSWORD": "<redacted>" }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Set-Cookie": "WASID4D=<redacted>; Path=/; HttpOnly" },
+    "body": { "userIdentity": "alice", "userInfo": { "salesRep": "alice" } }
+  }
+}

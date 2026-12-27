@@ -1,0 +1,22 @@
+{
+  "dataClasses": [
+    {
+      "name": "Customer",
+      "attributes": [
+        { "name": "name", "type": "string", "mandatory": true },
+        { "name": "annualRevenue", "type": "real" },
+        { "name": "createdAt", "type": "date" }
+      ],
+      "relations": [ { "name": "orders", "relatedDataClass": "Order" } ],
+      "functions": [ { "name": "recalculateScore" } ]
+    },
+    {
+      "name": "Order",
+      "attributes": [
+        { "name": "number", "type": "string" },
+        { "name": "total", "type": "real" }
+      ]
+    }
+  ],
+  "functions": [ { "name": "refreshAnalytics" } ]
+}

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ReferenceApp</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/FourD.Core/FourD.Core.csproj" />
+    <ProjectReference Include="../../src/FourD.Offline/FourD.Offline.csproj" />
+    <ProjectReference Include="../../src/FourD.Maui/FourD.Maui.csproj" />
+  </ItemGroup>
+</Project>

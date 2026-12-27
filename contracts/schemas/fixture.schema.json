@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fourd.invalid/schemas/fixture.schema.json",
+  "title": "FourD fixture header",
+  "type": "object",
+  "required": ["provenance"],
+  "properties": {
+    "provenance": { "type": "string" },
+    "capturedAt": { "type": "string", "format": "date-time" },
+    "serverVersion": { "type": "string" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "provenance": "verified: captured from local 4D Server 21.2 bundle (default directory Administrator, empty password)",
+  "capturedAt": "2026-12-27T01:29:11.816477Z",
+  "serverVersion": "4D/21.0.2",
+  "request": {
+    "method": "POST",
+    "path": "$directory/login",
+    "headers": {
+      "4D-USERNAME": "<redacted>",
+      "4D-PASSWORD": "<redacted>",
+      "Content-Length": "0"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Set-Cookie": "4DSID_<database>=<redacted>; Path=/; Max-Age=28800; SameSite=Strict; HttpOnly; Version=1",
+      "4DREST-INFO": "1.1"
+    },
+    "body": {
+      "result": true
+    }
+  }
+}

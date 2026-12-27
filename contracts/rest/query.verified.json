@@ -1,0 +1,38 @@
+{
+  "provenance": "verified: captured from local 4D Server 21.2 bundle",
+  "capturedAt": "2026-12-27T01:29:11.816477Z",
+  "serverVersion": "4D/21.0.2",
+  "request": {
+    "method": "GET",
+    "path": "Customer?$top=2&$attributes=ID,name,points"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "__DATACLASS": "Customer",
+      "__entityModel": "Customer",
+      "__GlobalStamp": 0,
+      "__COUNT": 4,
+      "__FIRST": 0,
+      "__ENTITIES": [
+        {
+          "__KEY": "1",
+          "__TIMESTAMP": "2026-12-27T01:16:21.067Z",
+          "__STAMP": 2,
+          "points": 15,
+          "ID": 1,
+          "name": "Acme"
+        },
+        {
+          "__KEY": "6",
+          "__TIMESTAMP": "2026-12-27T01:21:25.736Z",
+          "__STAMP": 3,
+          "points": 1,
+          "ID": 6,
+          "name": "PatchProbe2"
+        }
+      ],
+      "__SENT": 2
+    }
+  }
+}

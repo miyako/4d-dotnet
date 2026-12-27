@@ -1,0 +1,60 @@
+{
+  "provenance": "verified: captured from local 4D Server 21.2 bundle",
+  "capturedAt": "2026-12-27T01:29:11.816477Z",
+  "serverVersion": "4D/21.0.2",
+  "dataClass": {
+    "method": "POST",
+    "path": "Customer/echoText",
+    "body": [
+      "hello"
+    ],
+    "response": {
+      "status": 200,
+      "body": {
+        "result": "hello"
+      }
+    }
+  },
+  "entity": {
+    "method": "POST",
+    "path": "Customer(1)/addPoints",
+    "body": [
+      0
+    ],
+    "response": {
+      "status": 200,
+      "body": {
+        "__THIS": {
+          "__entityModel": "Customer",
+          "__DATACLASS": "Customer",
+          "__KEY": "1",
+          "__TIMESTAMP": "2026-12-27T01:29:11.843Z",
+          "__STAMP": 3,
+          "ID": 1,
+          "name": "Acme",
+          "city": "Paris",
+          "salesRep": "alice",
+          "points": 15,
+          "active": true,
+          "created": "27!12!2026",
+          "picture": null,
+          "notes": null,
+          "metadata": {
+            "tier": "gold"
+          },
+          "orders": {
+            "__deferred": {
+              "uri": "/rest/Customer[1]/orders?$expand=orders"
+            }
+          }
+        },
+        "result": {
+          "ok": true,
+          "id": 1,
+          "points": 15
+        }
+      }
+    }
+  },
+  "note": "Dataclass functions return {\"result\":...}. Entity functions return {\"__THIS\":...,\"result\":...}. Body is a JSON array."
+}

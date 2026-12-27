@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageType>Template</PackageType>
+    <PackageId>FourD.Templates</PackageId>
+    <Title>FourD .NET MAUI templates</Title>
+    <Description>Templates for the FourD .NET SDK: fourd-maui and fourd-console.</Description>
+    <PackageTags>dotnet-new;templates;4D;MAUI</PackageTags>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <Version>0.1.0-alpha</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="templates/**/*.cs" />
+    <None Remove="templates/**/*" />
+    <Content Include="templates/**/*" Exclude="templates/**/bin/**;templates/**/obj/**" />
+  </ItemGroup>
+</Project>

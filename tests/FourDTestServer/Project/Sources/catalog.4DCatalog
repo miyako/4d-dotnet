@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="FourDTestServer" uuid="B0000000000000000000000000000001" collation_locale="en">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Customer" uuid="A0010000000000000000000000000000" id="1">
+		<field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="name" uuid="F0010002000000000000000000000000" type="10" limiting_length="255" id="2"/>
+		<field name="city" uuid="F0010003000000000000000000000000" type="10" limiting_length="255" id="3"/>
+		<field name="salesRep" uuid="F0010004000000000000000000000000" type="10" limiting_length="255" id="4"/>
+		<field name="points" uuid="F0010005000000000000000000000000" type="6" id="5"/>
+		<field name="active" uuid="F0010006000000000000000000000000" type="1" id="6"/>
+		<field name="created" uuid="F0010007000000000000000000000000" type="8" id="7"/>
+		<field name="picture" uuid="F0010008000000000000000000000000" type="12" id="8"/>
+		<field name="notes" uuid="F0010009000000000000000000000000" type="14" id="9"/>
+		<field name="metadata" uuid="F001000A000000000000000000000000" type="21" id="10"/>
+		<primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+	</table>
+	<table name="Order" uuid="A0020000000000000000000000000000" id="2">
+		<field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="customerID" uuid="F0020002000000000000000000000000" type="4" id="2"/>
+		<field name="label" uuid="F0020003000000000000000000000000" type="10" limiting_length="255" id="3"/>
+		<field name="total" uuid="F0020004000000000000000000000000" type="6" id="4"/>
+		<field name="orderedAt" uuid="F0020005000000000000000000000000" type="8" id="5"/>
+		<primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+	</table>
+	<relation uuid="D0010000000000000000000000000000" name_Nto1="customer" name_1toN="orders" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0020002000000000000000000000000" name="customerID">
+				<table_ref uuid="A0020000000000000000000000000000" name="Order"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="ID">
+				<table_ref uuid="A0010000000000000000000000000000" name="Customer"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="ID">
+			<table_ref uuid="A0010000000000000000000000000000" name="Customer"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="ID">
+			<table_ref uuid="A0020000000000000000000000000000" name="Order"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="false"/>
+	</base_extra>
+</base>

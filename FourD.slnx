@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/eng/" />
+  <Folder Name="/eng/protocol-capture/">
+    <Project Path="eng/protocol-capture/ProtocolCapture.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/ConsoleSample/ConsoleSample.csproj" />
+    <Project Path="samples/ReferenceApp/ReferenceApp.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FourD.CodeGen.Tool/FourD.CodeGen.Tool.csproj" />
+    <Project Path="src/FourD.CodeGen/FourD.CodeGen.csproj" />
+    <Project Path="src/FourD.Core/FourD.Core.csproj" />
+    <Project Path="src/FourD.Maui.Controls/FourD.Maui.Controls.csproj" />
+    <Project Path="src/FourD.Maui/FourD.Maui.csproj" />
+    <Project Path="src/FourD.Offline/FourD.Offline.csproj" />
+    <Project Path="src/FourD.Templates/FourD.Templates.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FourD.Core.Tests/FourD.Core.Tests.csproj" />
+  </Folder>
+</Solution>
